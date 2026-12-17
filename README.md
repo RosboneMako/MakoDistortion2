@@ -1,3 +1,5 @@
+NOTE: This program is deprecated. New versions are posted under the RBOX repository!
+
 # Mako Distortion 2
 * JUCE VST guitar processor.
 * Tested on Windows only.
